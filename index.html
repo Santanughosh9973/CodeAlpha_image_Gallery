@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 class="title">Image Gallery</h1>
+
+      <div class="controls" role="group" aria-label="Gallery controls">
+        <div class="filters" aria-label="Filters">
+          <button class="btn" data-filter="all" aria-pressed="true">All</button>
+          <button class="btn" data-filter="nature">Nature</button>
+          <button class="btn" data-filter="city">City</button>
+          <button class="btn" data-filter="people">People</button>
+          <button class="btn" data-filter="food">Food</button>
+        </div>
+        <label class="search" aria-label="Search by caption">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <input id="search" type="search" placeholder="Search caption..." autocomplete="off" />
+        </label>
+      </div>
+    </header>
+
+    <section class="grid" id="gallery" aria-live="polite">
+    
+      <article class="card" tabindex="0" data-index="0" data-category="nature" data-caption="Foggy mountain at sunrise">
+        <img src="https://picsum.photos/id/1018/800/600" alt="Foggy mountain at sunrise" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Nature</span>
+          <span>Foggy mountain</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="1" data-category="city" data-caption="City skyline at dusk">
+        <img src="https://picsum.photos/id/1011/800/600" alt="City skyline at dusk" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">City</span>
+          <span>Skyline</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="2" data-category="people" data-caption="Woman with a red umbrella">
+        <img src="https://picsum.photos/id/1027/800/600" alt="Woman with a red umbrella" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">People</span>
+          <span>Beautiful Girl</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="3" data-category="food" data-caption="Fresh berries on a table">
+        <img src="https://picsum.photos/id/1080/800/600" alt="Fresh berries on a table" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Food</span>
+          <span>Berries</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="4" data-category="nature" data-caption="Waterfall in a forest">
+        <img src="https://picsum.photos/id/1015/800/600" alt="Waterfall in a forest" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Nature</span>
+          <span>Waterfall</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="5" data-category="city" data-caption="Street with neon lights">
+        <img src="https://picsum.photos/id/1035/800/600" alt="Street with neon lights" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">City</span>
+          <span>Neon street</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="6" data-category="people" data-caption="Friends laughing together">
+        <img src="https://wallpapers.com/images/hd/3-male-best-friends-n1lr9lz2vqwung2l.jpg" alt="Friends laughing together" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">People</span>
+          <span>Friends</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="7" data-category="food" data-caption="Pasta with basil and cheese">
+        <img src="https://img.freepik.com/premium-photo/healthy-delicious-pasta-advertisement-photoshoot-commercial-photography_950002-42647.jpg" alt="Pasta with basil and cheese" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Food</span>
+          <span>Pasta</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="8" data-category="nature" data-caption="Calm lake with reflection">
+        <img src="https://picsum.photos/id/1016/800/600" alt="Calm lake with reflection" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Nature</span>
+          <span>Lake</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="9" data-category="city" data-caption="Old town street in the morning">
+        <img src="https://picsum.photos/id/1031/800/600" alt="Old town street in the morning" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">City</span>
+          <span>Old town</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="10" data-category="people" data-caption="Family enjioying together">
+        <img src="https://www.verywellmind.com/thmb/VBQ6fdqTFwBV892bmQBhAwQ3hJs=/2122x1415/filters:fill(ABEAC3,1)/family-parents-grandparents-Morsa-Images-Taxi-56a906ad3df78cf772a2ef29.jpg" alt="Family" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">People</span>
+          <span>Family</span>
+        </div>
+      </article>
+
+      <article class="card" tabindex="0" data-index="11" data-category="food" data-caption="Stack of pancakes with syrup">
+        <img src="https://images.deliveryhero.io/image/fd-bd/LH/xndo-hero.jpg" alt="Stack of pancakes with syrup" loading="lazy" />
+        <div class="overlay"></div>
+        <div class="meta">
+          <span class="chip">Food</span>
+          <span>Biriyani</span>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+    </footer>
+  </main>
+
+  <aside class="lightbox" id="lightbox" aria-hidden="true" aria-label="Image viewer" role="dialog">
+    <div class="lb-content">
+      <button class="lb-close" id="lbClose" aria-label="Close (Esc)">✕</button>
+      <div class="lb-image-wrap">
+        <img class="lb-image" id="lbImg" alt="" />
+        <div class="lb-nav">
+          <button class="lb-btn" id="lbPrev" aria-label="Previous (←)">◀</button>
+          <button class="lb-btn" id="lbNext" aria-label="Next (→)">▶</button>
+        </div>
+      </div>
+      <div class="lb-caption"><span id="lbText"></span><span id="lbCounter"></span></div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
